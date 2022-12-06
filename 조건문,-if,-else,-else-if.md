@@ -1,4 +1,4 @@
-(조건문)
+# (조건문)
 if(true){
    alert('result:true');       // result : true
  }
