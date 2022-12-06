@@ -1,4 +1,4 @@
-Welcome to the James wiki!
+
 *숫자 제어
    Math.pow(3.2);    // 3^2=9
    >9
