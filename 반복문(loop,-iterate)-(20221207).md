@@ -22,9 +22,20 @@
   }                                                      // i=i+1 과 i++와 ++i 같다,
 ```
 * 반복문 없다면 ??
+```
 - for(var i=0; i<1000; i=i+1){                                 // 1000번을 반복 한다면
       document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 1000,  +(i+1)+ : 1~999,  +(i*2)+ : 2의 배수
   }                                                       
+```
+* 반복문의 제어
+```
+- for(var i=0; i<10; i++){   
+      if(i===5){                                    // i 값이 5가 되었을 때 break 됨
+         break;                            
+      document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 4, 
+  }                                                    
+
+
 
 
                                         
