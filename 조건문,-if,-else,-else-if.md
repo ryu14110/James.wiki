@@ -1,9 +1,9 @@
 ### (조건문)
-"""
+```
 if(true){
    alert('result:true');       // result : true
  }
-"""
+```
 if(false){
    alert('result:true');       // 출력하지 않음
  }
