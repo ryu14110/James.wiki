@@ -17,7 +17,7 @@
 ````
 * for 문 (while 문 보다 간단하다)
 ```
-- for(var i=0; i<10; i=i+1){                                     // (초기화,반복 조건, 반복 실행) 한 곳에 다 들어감
+- for(var i=0; i<10; i=i+1){                            // (초기화,반복 조건, 반복 실행) 한 곳에 다 들어감
       document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 9, 
   }                                                      // i=i+1 과 i++와 ++i 같다,
 ```
@@ -30,12 +30,12 @@
 * 반복문의 제어
 ```
 - for(var i=0; i<10; i++){   
-      if(i===5){                                    // i 값이 5가 되었을 때 *break* 되고 빠져 나감
+      if(i===5){                                    // i 값이 5가 되었을 때 **break** 되고 빠져 나감
          break;                            
       document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 4, 
   }                                                    
 - for(var i=0; i<10; i++){   
-      if(i===5){                                    // 5 가 빠지고 계속 됨 (*continue* 그 순간에만 종료 후 계속 된다.)
+      if(i===5){                                    // 5 가 빠지고 계속 됨 (**continue** 그 순간에만 종료 후 계속 된다.)
          continue;                            
       document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0,1,2,3,4,6,7,8,9 
   }    
