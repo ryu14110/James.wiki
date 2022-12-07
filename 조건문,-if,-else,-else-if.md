@@ -15,7 +15,7 @@ if (true){
   alert(4);   // 4
   }
   alert(5);   // 5
-```
+
 if (false){
   alert(1);   
   alert(2);   
@@ -38,10 +38,10 @@ if (false){
  } else {
   alert(2);
  }              // 2
-'''
 
+```
 ### (else ~ if)
-'''
+```
 if (false){
   alert(1); 
  } else if(true) {
@@ -71,3 +71,4 @@ if (false){
  } else {
   alert(4);
  }              // 4
+```
