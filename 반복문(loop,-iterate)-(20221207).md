@@ -1,6 +1,7 @@
 ### 반복문 : while , for
+* while 문
 ```
-* while (조건) {
+- while (조건) {
    반복해서 실행할 코드
   }
 
@@ -10,10 +11,20 @@
 
   var i = 0;                                       // 0 부터, (초기화)
 - while(i<10){                                     // 10 될 때까지, (반복 조건)
-      document.write("Coding everybody" +i+ "<br/>")_;  // Coding everybody 0 ~ 9
+      document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 9
       i=i+1;                                       // 0+1=1, (반복 실행)
   }   
 ````
-* for 
+* for 문 (while 문 보다 간단하다)
+```
+- for(var i=0; i<10; i=i+1){                                     // (초기화,반복 조건, 반복 실행) 한 곳에 다 들어감
+      document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 9, 
+  }                                                      // i=i+1 과 i++와 ++i 같다,
+```
+* 반복문 없다면 ??
+- for(var i=0; i<1000; i=i+1){                                 // 1000번을 반복 한다면
+      document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 1000,  +(i+1)+ : 1~999,  +(i*2)+ : 2의 배수
+  }                                                       
 
-                                         
+
+                                        
