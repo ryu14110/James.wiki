@@ -1,4 +1,4 @@
-# (조건문)
+### (조건문)
 
 if(true){
    alert('result:true');       // result : true
@@ -40,7 +40,7 @@ if (false){
  }              // 2
 '''
 
-# (else ~ if)
+### (else ~ if)
 '''
 if (false){
   alert(1); 
@@ -71,4 +71,3 @@ if (false){
  } else {
   alert(4);
  }              // 4
-'''
