@@ -3,7 +3,7 @@
 if(true){
    alert('result:true');       // result : true
  }
-```
+
 if(false){
    alert('result:true');       // 출력하지 않음
  }
@@ -15,7 +15,7 @@ if (true){
   alert(4);   // 4
   }
   alert(5);   // 5
-
+```
 if (false){
   alert(1);   
   alert(2);   
