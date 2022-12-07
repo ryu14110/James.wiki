@@ -25,7 +25,7 @@
 ```
 - for(var i=0; i<1000; i=i+1){                                 // 1000번을 반복 한다면
       document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0 ~ 1000, 
-  }                                                       //  +(i+1)+ : 1~999,  +(i*2)+ : 2의 배수                      
+  }                                                       //  +(i+1)+ : 1~999,  +(i*2)+ : 2의 배수
 ```
 * 반복문의 제어
 ```
@@ -39,7 +39,13 @@
          continue;                            
       document.write("Coding everybody" +i+ "<br/>")_;   // Coding everybody 0,1,2,3,4,6,7,8,9 
   }    
-
-
+```
+* 반복문의 중첩(반복문 안에 반복문이 들어감)
+```
+- for(var i=0; i<10; i++){   
+      for(var j=0; j<10; j++){                            
+         document.write("Coding everybody" +i+j+ "<br/>")_;   // Coding everybody 00, ~99 
+  }    
+```
 
                                         
