@@ -50,7 +50,7 @@
     function Programmer(name){
         this.name = name;
     }
-    Programmer.prototype = new Person();
+    Programmer.prototype = new Person();       // 상속의 핵심적인 부분 .prototype 이다.
     Programmer.prototype.coding = function(){  // (추가 된 부분) 
         return "hello world";                  // Person(부모)은 introduce 메소드 만 있고,
     }                                          // Program(객체)은 상속된 introduce와 자기 만의 coding 두 가지 메소드가 있다.
