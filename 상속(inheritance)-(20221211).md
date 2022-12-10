@@ -40,7 +40,7 @@
 ```
 ### 기능의 추가
 ```
--    function Person(name){
+-1) function Person(name){
         this.name = name;
     }
     Person.prototype.name = null;
@@ -59,3 +59,33 @@
     document.write(p1.coding()+"<br/>");
                           //'My name is egoing'
                             'hello world'
+------------------------------------------------------
+-2) Person.prototype.name = null;
+    Person.prototype.introduce = function(){
+            return 'My name is '+this.name;
+    }
+    function Programmer(name){
+        this.name = name;
+    }
+    Programmer.prototype = new Person();
+    Programmer.prototype.coding = function(){
+        return "hello world";
+    }
+    function Designer(name){
+        this.name = name;
+    }
+    Designer.prototype = new Person();
+    Designer.prototype.design = function(){
+        return "beautiful!";
+    }
+    var p1 = new Programmer('egoing');
+    document.write(p1.introduce()+"<br/>");
+    document.write(p1.coding()+"<br/>");
+
+    var p2 = new Designer('leezche');
+    document.write(p2.introduce()+"<br/>");
+    document.write(p2.design()+"<br/>");
+         // My name is egoing
+            hello world
+            My name is leezche
+            beautiful!
