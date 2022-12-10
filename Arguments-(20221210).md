@@ -3,7 +3,7 @@
 ```
    function sum(){                              // sum은 매개변수(parameter)가 현재 없다
         var i, _sum = 0;
-        for(i = 0; i<arguments.length; i++){
+        for(i = 0; i<arguments.length; i++){    // arguments.length는 4개(1,2,3,4)
             document.write(i+':'+arguments[i]+'<br/>');
             _sum += arguments[i];
         }
@@ -16,5 +16,36 @@
    1:2
    2:3
    3:4
+```
+### 매개변수의 수
+```
+- function zero(){
+       console.log(
+        'zero.length', zero.length,
+        'arguments', arguments.length
+       );
+    }
+    zero();      // zero.length 0 arguments 0
+
+-   function one(arg1){
+       console.log(
+        'one.length', one.length,
+        'arguments', arguments.length
+       );
+    }
+    one('val1','val2');  // one.length 1 arguments 2
+
+
+
+
+
+
+
+
+
+
+
+
+
    result:10
 
