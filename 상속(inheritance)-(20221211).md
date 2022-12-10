@@ -89,6 +89,7 @@
             hello world
             My name is leezche
             beautiful!
+-----------------------------------------
 -3)   function Person(name){
         this.name = name;
     }
