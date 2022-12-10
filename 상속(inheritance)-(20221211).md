@@ -19,3 +19,21 @@
     }
     var p1 = new Person('egoing');
     document.write(p1.introduce()+"<br/>");    // My name is egoing
+```
+### 상속의 사용방법
+```
+-    function Person(name){                 // 
+        this.name = name;
+    }
+    Person.prototype.name = null;
+    Person.prototype.introduce = function(){
+            return 'My name is '+this.name;
+    }
+    function Programmer(name){               // 새로운 생성자(Programmer) 객체를 만들어서 Person 이라는 생성자를 만든 객체가
+        this.name = name;                    // 동일한 기능을 갖도록 코드를 만든다.
+    }                                         // Programmer 가 Person 을 상속한다.
+    Programmer.prototype = new Person();
+                                            // p1은 prototype의 생성자의 프로프티에 들어 있는 객체와 같다, new Person
+    var p1 = new Person('egoing');          // 즉, 위에 있는 Person으로 만든 객체 이므로 객체가 갖고 있는 introduce의 메소드를 갖고있다.
+    document.write(p1.introduce()+"<br/>");  // 그래서 p1.introduce를 출력하면 My name is egoing 출력된다.
+                 // 'My name is egoing'
