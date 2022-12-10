@@ -37,3 +37,25 @@
     var p1 = new Person('egoing');          // 즉, 위에 있는 Person으로 만든 객체 이므로 객체가 갖고 있는 introduce의 메소드를 갖고있다.
     document.write(p1.introduce()+"<br/>");  // 그래서 p1.introduce를 출력하면 My name is egoing 출력된다.
                  // 'My name is egoing'
+```
+### 기능의 추가
+```
+-    function Person(name){
+        this.name = name;
+    }
+    Person.prototype.name = null;
+    Person.prototype.introduce = function(){
+            return 'My name is '+this.name;
+    }
+    function Programmer(name){
+        this.name = name;
+    }
+    Programmer.prototype = new Person();
+    Programmer.prototype.coding = function(){
+        return "hello world";
+    }
+    var p1 = new Programmer('egoing');
+    document.write(p1.introduce()+"<br/>");
+    document.write(p1.coding()+"<br/>");
+                          //'My name is egoing'
+                            'hello world'
