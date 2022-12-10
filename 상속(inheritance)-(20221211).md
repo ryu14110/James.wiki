@@ -89,3 +89,36 @@
             hello world
             My name is leezche
             beautiful!
+-3)   function Person(name){
+        this.name = name;
+    }
+    Person.prototype.name = null;
+    Person.prototype.introduce = function(){
+            return 'My nickname is '+this.name;  // name을 nickname으로 바꾸면
+    }
+    function Programmer(name){
+        this.name = name;
+    }
+    Programmer.prototype = new Person();
+    Programmer.prototype.coding = function(){
+        return "hello world";
+    }
+    function Designer(name){
+        this.name = name;
+    }
+    Designer.prototype = new Person();
+    Designer.prototype.design = function(){
+        return "beautiful!";
+    }
+    var p1 = new Programmer('egoing');
+    document.write(p1.introduce()+"<br/>");
+    document.write(p1.coding()+"<br/>");
+
+    var p2 = new Designer('leezche');
+    document.write(p2.introduce()+"<br/>");
+    document.write(p2.design()+"<br/>");
+        // My nickname is egoing             // 한번에 수정이 가능하다.
+           hello world
+           My nickname is leezche
+           beautiful!
+
