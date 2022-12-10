@@ -36,6 +36,7 @@
     one('val1','val2');  // one.length 1 arguments 2  // 인자는 2개
 ```
 ### 함수의 호출
+```
 - function sum(arg1, arg2){
        return arg1+arg2;
     }
