@@ -27,10 +27,10 @@
     }
     zero();      // zero.length 0 arguments 0
 
--   function one(arg1){
+- function one(arg1){
        console.log(
-        'one.length', one.length,
-        'arguments', arguments.length
+        'one.length', one.length,       // 1
+        'arguments', arguments.length    // 2
        );
     }
     one('val1','val2');  // one.length 1 arguments 2
