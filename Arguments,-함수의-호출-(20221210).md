@@ -16,6 +16,7 @@
    1:2
    2:3
    3:4
+   result:10
 ```
 ### 매개변수의 수
 ```
@@ -45,7 +46,7 @@
 - function sum(arg1, arg2){
        return arg1+arg2;
     }
-    alert(sum.apply(null,[1,2]));    // 3
+    alert(sum.apply(null,[1,2]));    // 3  // 복잡해서 쓰지 않음
 
 
 
@@ -60,5 +61,5 @@
 
 
 
-   result:10
+  
 
