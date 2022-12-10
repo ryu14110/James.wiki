@@ -51,9 +51,9 @@
         this.name = name;
     }
     Programmer.prototype = new Person();
-    Programmer.prototype.coding = function(){
-        return "hello world";
-    }
+    Programmer.prototype.coding = function(){  // (추가 된 부분) 
+        return "hello world";                  // Person(부모)은 introduce 메소드 만 있고,
+    }                                          // Program(객체)은 상속된 introduce와 자기 만의 coding 두 가지 메소드가 있다.
     var p1 = new Programmer('egoing');
     document.write(p1.introduce()+"<br/>");
     document.write(p1.coding()+"<br/>");
