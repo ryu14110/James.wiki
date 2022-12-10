@@ -74,13 +74,13 @@
     function Designer(name){
         this.name = name;
     }
-    Designer.prototype = new Person();
-    Designer.prototype.design = function(){
-        return "beautiful!";
-    }
-    var p1 = new Programmer('egoing');
-    document.write(p1.introduce()+"<br/>");
-    document.write(p1.coding()+"<br/>");
+    Designer.prototype = new Person();            // Person 이라는 공통의 부모가 있고
+    Designer.prototype.design = function(){       // Programmer, Designer 객체가 Person이라는 객체를 상속하고 있다
+        return "beautiful!";                     
+    }                                             // Person은 기본적인 introduce를 가지고 있고
+    var p1 = new Programmer('egoing');            // Programmer, Desinger는 상속 받은 introduce와
+    document.write(p1.introduce()+"<br/>");       // 각자가 가지고 있는 coding과 design 메소드를 구현해서
+    document.write(p1.coding()+"<br/>");          // 본래의 객체를 확장해서 자신에게 맞는 기능을 추가해서 확장한다.
 
     var p2 = new Designer('leezche');
     document.write(p2.introduce()+"<br/>");
