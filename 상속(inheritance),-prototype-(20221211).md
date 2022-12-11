@@ -122,4 +122,16 @@
            hello world
            My nickname is leezche
            beautiful!
+```
+### prototype
+```
+-    function Ultra(){}
+        Ultra.prototype.ultraProp = true;
+    function Super(){}
+        Super.prototype = new Ultra();
+    function Sub(){}
+        Sub.prototype =new Super();       // Ultra(ultraProp=true)  <-  Super  <-  Sub   그래서 true 출력된다.
+    var o = new Sub();
+    console.log(o.ultraProp);      // true
+
 
