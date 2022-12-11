@@ -123,7 +123,7 @@
            My nickname is leezche
            beautiful!
 ```
-### prototype
+### prototype & prototype chain
 ```
 -    function Ultra(){}
         Ultra.prototype.ultraProp = true;
