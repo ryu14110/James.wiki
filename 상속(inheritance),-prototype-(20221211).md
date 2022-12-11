@@ -130,8 +130,16 @@
     function Super(){}                        // 생성자(함수)
         Super.prototype = new Ultra();
     function Sub(){}
-        Sub.prototype =new Super();       // Ultra(ultraProp=true)  <-  Super  <-  Sub   그래서 true 출력된다.
-    var o = new Sub();                    // o변수 안에는 생성자 Sub
-    console.log(o.ultraProp);      // true
-
-
+        Sub.prototype =new Super();       // Ultra(ultraProp=true)  ->  Super  ->  Sub   그래서 true 출력된다.: prototype의 chain
+    var o = new Sub();                    // o 변수 안에는 생성자 Sub 는 true 를 출력 한다.
+    console.log(o.ultraProp);      // 'true'
+---------------------------------------
+- function Ultra(){}
+    Ultra.prototype.ultraProp = true;
+    function Super(){}
+    Super.prototype = new Ultra();
+    function Sub(){}
+    Sub.prototype = new Super();
+    var o = new Sub();
+    o.ultraProp = 1
+    console.log(o.ultraProp);      // '1'
